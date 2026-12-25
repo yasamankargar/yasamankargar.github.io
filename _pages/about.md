@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. Candidate in Materials Science & Engineering, <a href='https://engineering.washu.edu/'>Washington University in St. Louis</a><br>American Heart Association Fellow
+subtitle: Ph.D. Candidate in Materials Science & Engineering, <a href='https://engineering.washu.edu/'>Washington University in St. Louis</a><br><strong style='color:#8e44ad'>American Heart Association Predoctoral Fellow</strong>
 
 profile:
   align: right
